@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="studio_bg">#000000</color>
+    <color name="studio_surface">#CC0D1117</color>
+    <color name="studio_button_bg">#B3151A22</color>
+    <color name="studio_button_border">#3DFFFFFF</color>
+    <color name="studio_button_text">#FFFFFF</color>
+    <color name="studio_rec_red">#DC2626</color>
+    <color name="studio_ok_green">#16A34A</color>
+</resources>

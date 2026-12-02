@@ -1,0 +1,2 @@
+-keep class hu.camerastudio.phone.** { *; }
+-keepattributes *Annotation*

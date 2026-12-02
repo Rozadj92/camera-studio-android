@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera Studio</string>
+    <string name="btn_reconnect">Újracsatlakozás</string>
+    <string name="btn_server">Szerver</string>
+    <string name="btn_hud">Gombok</string>
+    <string name="btn_save_connect">Mentés és csatlakozás</string>
+    <string name="btn_scan_lan">LAN keresés</string>
+    <string name="btn_cancel">Mégse</string>
+    <string name="status_searching">Camera Studio szerver keresése...</string>
+</resources>
